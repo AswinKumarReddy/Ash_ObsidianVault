@@ -69,7 +69,7 @@
               "type": "markdown",
               "state": {
                 "file": "Cognitive Core/2. Areas/Travel log/London Exploration/Greenwich.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -170,7 +170,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Cognitive Core/3. Resources/Tax Filing/Resources/Tax Filing Learnings and Reference (Amazon SDE2).md",
+            "file": "Cognitive Core/2. Areas/Travel log/London Exploration/Greenwich.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
