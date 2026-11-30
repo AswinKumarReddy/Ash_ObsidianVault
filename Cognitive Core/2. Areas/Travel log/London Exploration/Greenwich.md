@@ -100,7 +100,7 @@ Greenwich has **two distinct pockets** that are easy to combine or explore separ
 ## Visit Log
 > Log each visit in one row and paste the link to that day's journal record (where your perspective, photos, and full day details live).
 
-| Date       | Did / Highlights   | Journal Link                                      | Personal Notes |
-| ---------- | ------------------ | ------------------------------------------------- | -------------- |
-| YYYY-MM-DD |                    | [Link](diarium://view?entryId=639310798430365740) |                |
-| 30-11-26   | Hunger games movie | [Link](diarium://view?entryId=639316735288040620) |                |
+| Date       | Did / Highlights                      | Journal Link                                      | Personal Notes |
+| ---------- | ------------------------------------- | ------------------------------------------------- | -------------- |
+| YYYY-MM-DD | I play rocky movie and Japanese foods | [Link](diarium://view?entryId=639310798430365740) |                |
+| 30-11-26   | Hunger games movie                    | [Link](diarium://view?entryId=639316735288040620) |                |
