@@ -11,7 +11,7 @@ tags:
 - [ ] The Apothecary diaries S3
 - [ ] Bleach
 - [ ] Cahinsaw Man - The movie
-- [ ] My Hero Academia - Final season
+- [x] My Hero Academia - Final season
 - [ ] Tokyo Revengers
 - [x] Wind Breaker
 - [ ] Mushoku Tensei: Jobless reincarnation
