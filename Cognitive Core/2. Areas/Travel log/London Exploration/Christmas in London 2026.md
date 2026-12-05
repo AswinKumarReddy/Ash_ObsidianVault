@@ -91,6 +91,18 @@ A 20-day game plan and bucket list for experiencing your **first Christmas in Lo
 
 ---
 
+## Worth-It Festive Splurges (Book Ahead!)
+> Special first-Christmas experiences that are genuinely memorable and worth treating yourself to.
+
+- [ ] **Fortnum & Mason Festive Afternoon Tea** *(Diamond Jubilee Tea Salon, 4th Floor, 181 Piccadilly)* — The quintessential London luxury Christmas treat: spiced Suffolk ham finger sandwiches, warm scones with clotted cream, mincemeat tarts, sticky figgy loaf, and their signature **Christmas Black Tea** (with cocoa nibs, clementine & spices)—or pick High Tea (includes Beef Wellington) / Savoury Tea. *(Smart-casual dress code; reserve online ASAP.)*
+- [ ] **The Chalet by Jimmy Garcia at Somerset House** — Pair **Skate at Somerset House** with their retro ski-chalet pop-up right in the West Wing for tableside melted **Traditional Alpine Raclette** with new potatoes, charcuterie & winter cocktails.
+- [ ] ***A Christmas Carol* at The Old Vic** *(12 Nov 2026 – 9 Jan 2027)* — Matthew Warchus's famous immersive in-the-round staging (10th anniversary 2026 production starring Giles Terera)—magical even if you don't usually go to theatre, right near Southbank/Waterloo.
+- [ ] **English National Ballet’s *The Nutcracker* at London Coliseum** *(17 Dec 2026 – 10 Jan 2027)* — Over 100 dancers and live Tchaikovsky orchestra set in Edwardian London on Christmas Eve.
+- [ ] **Carols at Royal Albert Hall** *(19–24 Dec 2026)* — Good Circle/Arena seats with massed choir and Royal Philharmonic Orchestra for full goosebumps sing-along atmosphere.
+- [ ] **Christmas at Kew Gardens** *(Evenings 13 Nov 2026 – 3 Jan 2027)* — Worth every penny for your first year: 3km illuminated glasshouse & laser trail (book a 5:00–6:30 PM slot ASAP).
+
+---
+
 ## Weekend-by-Weekend Plan (Dec 6 – Dec 25, 2026)
 
 ### Kick-Off: Sun, Dec 6 (Tomorrow!) — West End Christmas Lights Walk
@@ -103,17 +115,17 @@ A 20-day game plan and bucket list for experiencing your **first Christmas in Lo
 - **Saturday (Foodie Thames Walk):**
   - **Morning / Lunch (11:00 AM):** Start at **Christmas at Borough Market** before peak afternoon crowds—hunt down a Christmas sandwich, gourmet mince pie, and mulled cider.
   - **Afternoon:** Walk along the river past **Winter by the River** (Tower Bridge views) → arrive at **Southbank Centre Winter Market** by dusk for fairy lights, raclette, and mulled wine.
-  - **Evening:** **Skate at Somerset House** (just across Waterloo Bridge from Southbank!) *or* take a short trip to **Glide at Battersea Power Station**.
+  - **Evening:** **Skate at Somerset House** (just across Waterloo Bridge from Southbank!) + optional splurge dinner at **The Chalet by Jimmy Garcia** right by the rink, *or* take a short trip to **Glide at Battersea Power Station**.
 - **Sunday (Greenwich Festive Afternoon OR Kensington):**
   - *Option A ([[Greenwich]]):* **Greenwich Market** festive stalls + **Queen's House Ice Rink** + sunset from Greenwich Park + cosy Sunday Roast at **Trafalgar Tavern** or **The Cutty Sark Pub** (+ Cineworld O2 movie!).
   - *Option B (West London):* **Hyde Park Winter Wonderland** (book an off-peak morning/early afternoon slot for lower crowds/entry) → walk/bus to **The Churchill Arms** in Kensington at dusk to see the lights + grab a pint/Thai food inside.
 
 ### Weekend 2: Sat Dec 19 – Sun Dec 20 — Light Trails, Carols & Big Finale
-- **Saturday (Botanical Magic or Choirs):**
-  - **Day:** Pick up remaining festive treats or explore **Coal Drops Yard (King's Cross)** / **Marylebone** / **Mayfair (Annabel’s & Mount Street)**.
+- **Saturday (Afternoon Tea + Botanical Magic):**
+  - **Day / Afternoon:** Treat yourself to **Fortnum & Mason Festive Afternoon Tea** in Piccadilly (or browse **Coal Drops Yard** / **Mayfair**), then hop on the District line out to Kew.
   - **Evening:** **Christmas at Kew Gardens** (book a ~5:00–6:30 PM slot ASAP—sells out fast!).
-- **Sunday (Carols & Classic London):**
-  - **Afternoon / Evening:** **Carols at Royal Albert Hall** (runs Dec 19–24!) *or* a free choral Evensong / carol concert in Central London + dusk visit to **Trafalgar Square** to see the Norwegian tree and carolers.
+- **Sunday (Carols or Festive Theatre):**
+  - **Afternoon / Evening:** **Carols at Royal Albert Hall** (runs Dec 19–24!) *or* **A Christmas Carol at The Old Vic** / **ENB Nutcracker at London Coliseum**, paired with a dusk stop at **Trafalgar Square** for the Norwegian tree.
 
 ### Christmas Week & Crucial First-Timer Tips (Mon Dec 21 – Fri Dec 25)
 - **Mon–Wed (Dec 21–23):** Great evenings for **last-minute festive cinema** (Prince Charles Cinema / Cineworld), a **Panto** or West End show, or grabbing any missed Borough/Southbank market snacks.
@@ -122,8 +134,18 @@ A 20-day game plan and bucket list for experiencing your **first Christmas in Lo
   - ⚠️ **Do all grocery shopping by Dec 24** (supermarkets close early and stay shut on Dec 25).
 - **Fri, Dec 25 (Christmas Day):**
   - ⚠️ **ZERO public transport runs in London** (no Tube, buses, Overground, Elizabeth line, DLR, trains, or Uber Boat). Almost all shops and attractions are closed, and restaurants require pre-booked Christmas menus months ahead.
-  - ✅ **What to do:** Embrace the famous **"Christmas Day Big Walk"**—stroll or cycle (Santander Bikes still work!) through eerily quiet Central London landmarks (Big Ben, Trafalgar Square, Buckingham Palace, Hyde Park) with zero traffic!
+  - ✅ **Local Walk from IG6 (Hainault / Fairlop):** Since you're in IG6, you have **Fairlop Waters Country Park** and **Hainault Forest Country Park** right nearby for a crisp, quiet Christmas morning/afternoon walk (note: car parks, toilets & 1856 Café are closed on Dec 25, so bring a flask/snacks and finish before ~4:00 PM sunset).
+  - *Alternative (if driving/cab):* No Congestion Charge or ULEZ on Dec 25, so Central London streets are super quiet for a Christmas Day drive & walk.
 - **Dec 26 – Jan 3 ("Twixmas"):** Boxing Day has reduced Tube/rail service; great news is **West End lights, Southbank, Winter Wonderland, Kew, Somerset House, and Battersea Glide all stay open until Jan 3–10!**
+
+### Your Central Line Shortcut (From Hainault / Fairlop · IG6)
+- **Zero-change direct rides on the Central line:**
+  - **Bond Street / Oxford Circus** → straight into the West End Lights Walk (Carnaby, Regent St, Mayfair).
+  - **Tottenham Court Road** → 5-min walk to **Leicester Square**, **Chinatown**, and **Covent Garden**.
+  - **Holborn** → ~8-min walk down to **Somerset House** & **Southbank** across Waterloo Bridge.
+  - **Marble Arch / Lancaster Gate / Queensway** → right beside **Hyde Park Winter Wonderland** and a short walk/bus to **The Churchill Arms** (Notting Hill Gate is also directly on the Central line!).
+  - **Stratford** → quick switch to the Jubilee line straight to **North Greenwich (The O2 / Cineworld)** and Greenwich Peninsula.
+- **Late-night tip:** Check the train destination board when heading east so you catch the **Hainault (via Newbury Park)** branch (or change at Woodford/Leytonstone if needed).
 
 ---
 
