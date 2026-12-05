@@ -5,6 +5,6 @@
 - [ ] John wick 3
 - [ ] Spiderman across the spider verse
 - [ ] The Odyssey
-- [ ] Lokah
+- [ ] 12 angry men
 - [x] The Prestige
 - [x] Hail Mary
