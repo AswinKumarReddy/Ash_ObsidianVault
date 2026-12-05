@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2. Areas/Movies and Entertainment/Watch entries/Movies.md",
+                "file": "2. Areas/Travel log/London Exploration/Christmas in London 2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Movies"
+              "title": "Christmas in London 2026"
             }
           }
         ]
@@ -209,11 +209,11 @@
       "agent-console:Agent Console": false
     }
   },
-  "active": "91c6e00ff053d8ae",
+  "active": "401ad2f8111c179d",
   "lastOpenFiles": [
+    "2. Areas/Movies and Entertainment/Watch entries/Movies.md",
     "2. Areas/Travel log/London Exploration/Christmas in London 2026.md",
     "2. Areas/Movies and Entertainment/Watch entries/Anime.md",
-    "2. Areas/Movies and Entertainment/Watch entries/Movies.md",
     "2. Areas/Movies and Entertainment/Watch entries/Series.md",
     "2. Areas/Travel log/London Exploration/Greenwich.md",
     "2. Areas/Travel log/London Exploration/Leicester Square.md",
