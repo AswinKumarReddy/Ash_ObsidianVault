@@ -194,8 +194,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 399.5,
-    "collapsed": true
+    "width": 399.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -210,7 +209,7 @@
       "agent-console:Agent Console": false
     }
   },
-  "active": "401ad2f8111c179d",
+  "active": "1a62463e16a8e142",
   "lastOpenFiles": [
     "2. Areas/Travel log/London Exploration/Christmas 26/Christmas in London 2026.md",
     "2. Areas/Travel log/London Exploration/Christmas in London 2026.md",
