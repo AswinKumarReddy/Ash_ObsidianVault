@@ -28,9 +28,9 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
 ## Street-by-Street Checklist
 
 - [ ] **1. Oxford Street & Selfridges** *(Exit Bond Street Station)* · [📍 Oxford St / Selfridges Map](https://www.google.com/maps/search/?api=1&query=Selfridges+Oxford+Street+London)
-  - [ ] **Selfridges Windows ("Christmas and the City")** — Walk along the Oxford St storefront to see the global festive cities (NY, Tokyo, Paris, London, etc.).
   - [ ] **Disney+ *Home Alone* Takeover (Duke St side of Selfridges)** — Spot the swinging paint cans window, check out the NY subway carriage *Downtown Café* inside, or grab a slice from **Little Nero's Pizza van**.
   - [ ] **Oxford Street Star Canopy** — Walk east toward New Bond St under the illuminated stars & 2026 Harry Potter touches.
+  - [x] **Selfridges Windows ("Christmas and the City")** — Walk along the Oxford St storefront to see the global festive cities (NY, Tokyo, Paris, London, etc.).
 
 - [ ] **2. New Bond Street** *(Turn south off Oxford St, walk down toward Piccadilly/Burlington Gardens)* · [📍 New Bond St Map](https://www.google.com/maps/search/?api=1&query=New+Bond+Street+London)
   - [ ] **Crown Jewels Overhead Lights** — Look up at the ~90,000 LEDs styled as tiaras, pearls & the Imperial State Crown (final year of this display!).
