@@ -6,6 +6,7 @@
 - [ ] Spiderman across the spider verse
 - [ ] The Odyssey
 - [ ] 12 angry men
+- [ ] Hanuman Ansh
 - [x] Rockstar
 - [x] The Prestige
 - [x] Hail Mary
