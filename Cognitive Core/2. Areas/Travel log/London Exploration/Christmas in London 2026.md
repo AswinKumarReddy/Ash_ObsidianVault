@@ -47,7 +47,7 @@ A 20-day game plan and bucket list for experiencing your **first Christmas in Lo
 ## Famous Christmas Markets & Mega-Events
 - [ ] **Southbank Centre Winter Market** *(2 Nov 2026 – 3 Jan 2027 · Free)* — Alpine wooden chalets along the Thames beneath Hungerford Bridge; best riverside vibe for mulled wine, bratwurst, raclette, and views of the London Eye.
 - [ ] **Christmas at Borough Market** *(30 Nov – 31 Dec 2026 · Free)* — London's premier foodie market dressed with towering trees and garlands; unbeatable for festive sandwiches, gourmet mince pies, cheeses, and mulled cider.
-- [ ] **Hyde Park Winter Wonderland** *(19 Nov 2026 – 3 Jan 2027 · Pre-book timed entry)* — Massive festive mega-fair with rollercoasters, Bavarian Village beer halls, circus shows, UK's largest open-air ice rink, and Magical Ice Kingdom (2026 theme: Peter Pan). *(Free or cheaper on off-peak weekday/morning slots.)*
+- [ ] **Hyde Park Winter Wonderland** *(19 Nov 2026 – 3 Jan 2027 · Pre-book timed entry at https://hydeparkwinterwonderland.com)* — Massive festive mega-fair with rollercoasters, Bavarian Village beer halls, circus shows (*Gandeys K-Pop Dragon Circus*), **Bar Ice** (`-10°C` ice bar), UK's largest open-air ice rink, and Magical Ice Kingdom (2026 theme: *Peter Pan*). *(Best as a 1.5–2 hr **Mon–Thu off-peak evening stroll**—free/cheaper entry and much lighter crowds.)*
 - [ ] **Christmas in Leicester Square** *(31 Oct 2026 – 3 Jan 2027 · Free market entry)* — Compact wooden chalet market right next to Cineworld; great for a pre-movie hot chocolate or festive snack.
 - [ ] **Greenwich Market & Cutty Sark** *(Daily · Free)* — Covered World Heritage craft & street-food market glowing with lanterns, paired with historic riverside pubs and Queen's House ice rink.
 - [ ] **Winter by the River (London Bridge City)** *(Free)* — Connects cleanly on a riverside walk between Southbank and Borough Market with Tower Bridge views.
@@ -57,14 +57,16 @@ A 20-day game plan and bucket list for experiencing your **first Christmas in Lo
 
 ## Seasonal Experiences (Skating, Light Trails, Carols & Cinema)
 
-### Ice Skating (Book Ahead for Evening Slots)
-- [ ] **Skate at Somerset House** *(11 Nov 2026 – 10 Jan 2027)* — Neoclassical courtyard framed by a 40ft tree; the most photogenic classic London rink (look out for *Skate Lates* DJ nights).
+### Ice Skating (Beginner & Solo Tips)
+> Note: Animal skating aids (penguins/seals) are mainly for small kids (under 1m at Winter Wonderland). If you're brand new to skating, book a quieter **weekday slot** (or **Somerset House Skate School** adult beginner session), lace boots tightly around the ankle, wear gloves—or just watch with a warm drink from the terrace!
+- [ ] **Skate at Somerset House** *(11 Nov 2026 – 10 Jan 2027 · https://www.somersethouse.org.uk)* — Neoclassical courtyard framed by a 40ft tree; the most photogenic classic London rink (also has *Skate Lates* DJ nights & adult beginner lessons).
 - [ ] **Glide at Battersea Power Station** *(6 Nov 2026 – 3 Jan 2027)* — Three interconnected riverfront rinks + a 200m ice trail circling a 30ft tree against the lit-up Power Station.
 - [ ] **Queen’s House Ice Rink (Greenwich)** *(18 Nov 2026 – 3 Jan 2027)* — London's only ice rink in a UNESCO World Heritage Site (expanded 40% bigger for 2026) with Thames/Canary Wharf views.
 
-### Light Trails & Music
-- [ ] **Christmas at Kew Gardens** *(Selected evenings 13 Nov 2026 – 3 Jan 2027 · Book ASAP)* — 3km illuminated botanical trail through glowing tunnels, lasers, and the Temperate House glasshouse.
-- [ ] **Carols at Royal Albert Hall** *(19–24 Dec 2026 · Ticketed)* — Massed choir, orchestra, and audience sing-alongs in one of the world's great concert halls.
+### Light Trails, Concerts & Theatre
+- [ ] **Christmas at Kew Gardens** *(Selected evenings 13 Nov 2026 – 3 Jan 2027 · £29.50 off-peak / £37.00 peak · Book ASAP)* — 3km illuminated botanical trail (1.5–2 hr walk, open 4:20–10:00 PM, last entry ~7–8 PM). **Best on a Mon–Wed evening after work** from Liverpool Street (~45–55 mins via Central → Holborn → Piccadilly → Hammersmith → District, or Elizabeth → Whitechapel → District; aim for a 6:20–6:40 PM slot).
+- [ ] **Carols at Royal Albert Hall** *(19–24 Dec 2026 · ~2.5 hrs · £25–£85+ face value)* — Grand orchestral & choir sing-along concert (non-religious festive mix + classic carols); great solo!
+- [ ] ***A Christmas Carol* at The Old Vic** *(12 Nov 2026 – 9 Jan 2027 · ~2 hrs incl. 20-min interval · £40–£115+)* — **Stage play** (not a concert!) adapted from Dickens' secular ghost/redemption story starring Giles Terera—famous for snowfall, live music, and mince pies handed out. Great solo!
 - [ ] **St Paul’s Cathedral / Westminster Abbey Carols** — Check unticketed early-December choral music / Evensong (23–24 Dec main services require advance ballot/tickets).
 - [ ] **Festive Film at Prince Charles Cinema** *(Leicester Square)* — Catch *Elf*, *Home Alone*, *Die Hard*, *The Muppet Christmas Carol*, or *It's a Wonderful Life* in a packed London cinema crowd.
 - [ ] **Christmas Pantomime ("Panto") or Nutcracker** — A uniquely British theatre tradition (interactive comedy, music, audience call-and-response) or ballet at the London Coliseum / Royal Opera House.
@@ -94,38 +96,50 @@ A 20-day game plan and bucket list for experiencing your **first Christmas in Lo
 ## Worth-It Festive Splurges (Book Ahead!)
 > Special first-Christmas experiences that are genuinely memorable and worth treating yourself to.
 
-- [ ] **Fortnum & Mason Festive Afternoon Tea** *(Diamond Jubilee Tea Salon, 4th Floor, 181 Piccadilly)* — The quintessential London luxury Christmas treat: spiced Suffolk ham finger sandwiches, warm scones with clotted cream, mincemeat tarts, sticky figgy loaf, and their signature **Christmas Black Tea** (with cocoa nibs, clementine & spices)—or pick High Tea (includes Beef Wellington) / Savoury Tea. *(Smart-casual dress code; reserve online ASAP.)*
 - [ ] **The Chalet by Jimmy Garcia at Somerset House** — Pair **Skate at Somerset House** with their retro ski-chalet pop-up right in the West Wing for tableside melted **Traditional Alpine Raclette** with new potatoes, charcuterie & winter cocktails.
-- [ ] ***A Christmas Carol* at The Old Vic** *(12 Nov 2026 – 9 Jan 2027)* — Matthew Warchus's famous immersive in-the-round staging (10th anniversary 2026 production starring Giles Terera)—magical even if you don't usually go to theatre, right near Southbank/Waterloo.
+- [ ] ***A Christmas Carol* at The Old Vic** *(12 Nov 2026 – 9 Jan 2027 · ~2 hrs · £40–£115+)* — Matthew Warchus's famous immersive in-the-round **stage play** (10th anniversary 2026 production starring Giles Terera)—magical even if you don't usually go to theatre, right near Southbank/Waterloo.
 - [ ] **English National Ballet’s *The Nutcracker* at London Coliseum** *(17 Dec 2026 – 10 Jan 2027)* — Over 100 dancers and live Tchaikovsky orchestra set in Edwardian London on Christmas Eve.
-- [ ] **Carols at Royal Albert Hall** *(19–24 Dec 2026)* — Good Circle/Arena seats with massed choir and Royal Philharmonic Orchestra for full goosebumps sing-along atmosphere.
-- [ ] **Christmas at Kew Gardens** *(Evenings 13 Nov 2026 – 3 Jan 2027)* — Worth every penny for your first year: 3km illuminated glasshouse & laser trail (book a 5:00–6:30 PM slot ASAP).
+- [ ] **Carols at Royal Albert Hall** *(19–24 Dec 2026 · ~2.5 hrs · £25–£85+)* — Good Circle/Arena seats with massed choir and Royal Philharmonic Orchestra for full goosebumps sing-along atmosphere.
+- [ ] **Christmas at Kew Gardens** *(Evenings 13 Nov 2026 – 3 Jan 2027 · £29.50–£37.00)* — Worth every penny for your first year: 3km illuminated glasshouse & laser trail (go on a **Mon–Wed evening after work** if you can!).
 
 ---
 
 ## Weekend-by-Weekend Plan (Dec 6 – Dec 25, 2026)
 
-### Kick-Off: Sun, Dec 6 (Tomorrow!) — West End Christmas Lights Walk
-*Best easy starter because it's free, zero tickets needed, and instantly puts you in the London Christmas mood.*
-- **3:30 PM:** Start at **Bond Street / Oxford Street** as the lights switch on at dusk → walk down **Carnaby Street** (90s neon theme + Kingly Court) → curve down **Regent Street** (Angels).
-- **5:00 PM:** Window-shop **Fortnum & Mason** (Piccadilly) → cut through **Leicester Square Christmas Market** (optionally catch a festive film at Cineworld or Prince Charles Cinema).
-- **6:30 PM:** Finish at **Covent Garden** for the giant tree, hourly snowfall, and dinner nearby (or Chinatown!).
+> **Tag Guide for Flexible Planning:**
+> - 🗓️ **`[Weekday Better]`** = Same experience, way smaller crowds & often cheaper/easier slots. Easy to knock out after work from **Liverpool Street**!
+> - ☀️ **`[Weekend Best]`** = Better kept for Sat/Sun (daylight loops, weekend-only markets, Sunday roasts, or relaxed theatre/concert outings).
 
-### Weekend 1: Sat Dec 12 – Sun Dec 13 — Festive Food, Thames Markets & Ice Skating
-- **Saturday (Foodie Thames Walk):**
-  - **Morning / Lunch (11:00 AM):** Start at **Christmas at Borough Market** before peak afternoon crowds—hunt down a Christmas sandwich, gourmet mince pie, and mulled cider.
-  - **Afternoon:** Walk along the river past **Winter by the River** (Tower Bridge views) → arrive at **Southbank Centre Winter Market** by dusk for fairy lights, raclette, and mulled wine.
-  - **Evening:** **Skate at Somerset House** (just across Waterloo Bridge from Southbank!) + optional splurge dinner at **The Chalet by Jimmy Garcia** right by the rink, *or* take a short trip to **Glide at Battersea Power Station**.
-- **Sunday (Greenwich Festive Afternoon OR Kensington):**
-  - *Option A ([[Greenwich]]):* **Greenwich Market** festive stalls + **Queen's House Ice Rink** + sunset from Greenwich Park + cosy Sunday Roast at **Trafalgar Tavern** or **The Cutty Sark Pub** (+ Cineworld O2 movie!).
-  - *Option B (West London):* **Hyde Park Winter Wonderland** (book an off-peak morning/early afternoon slot for lower crowds/entry) → walk/bus to **The Churchill Arms** in Kensington at dusk to see the lights + grab a pint/Thai food inside.
+### Weekday After-Work Shortcut (Mon–Thu from Liverpool Street)
+If you want to clear items before the weekend:
+1. **West End Lights Walk** *(12 mins on Central line to Oxford Circus/Bond St)* — Way calmer Mon–Thu evening than Sat/Sun.
+2. **Christmas at Kew Gardens** *(~45–55 mins to Kew Gardens; aim for 6:20–6:40 PM slot)* — Thinner crowds, easier slots, cheaper off-peak nights.
+3. **Hyde Park Winter Wonderland** *(~18 mins on Central line to Marble Arch)* — Free/cheap off-peak entry & short queues Mon–Thu.
+4. **Southbank Centre Winter Market** *(short hop via Waterloo/Embankment)* — Same chalets & mulled wine, way less crowded than weekends.
+5. **Borough Market Lunch Run** *(~15 mins to London Bridge)* — Open 7 days in Dec (10 AM–5 PM Mon–Wed); great for a weekday lunch escape since it closes at 5 PM!
+6. **The Churchill Arms / Coal Drops Yard / Mayfair** — Much easier to get a pint/table inside Churchill Arms on a Mon–Thu night.
+
+### Kick-Off: Sun, Dec 6 (Today!) — West End Christmas Lights Walk `🗓️ [Weekday Better]`
+*Doing it today is a great free kick-off, though if you can't make it tonight, Mon–Thu after work from Liverpool Street actually has much smaller crowds!*
+- **3:30 PM:** Start at **Bond Street / Oxford Street** `🗓️ [Weekday Better]` as the lights switch on at dusk → walk down **Carnaby Street** (90s neon theme + Kingly Court) → curve down **Regent Street** (Angels).
+- **5:00 PM:** Window-shop **Fortnum & Mason** (Piccadilly) → cut through **Leicester Square Christmas Market** `🗓️ [Weekday Better]` (optionally catch a festive film at Cineworld or Prince Charles Cinema).
+- **6:30 PM:** Finish at **Covent Garden** `🗓️ [Weekday Better]` for the giant tree, hourly snowfall, and dinner nearby (or Chinatown!).
+
+### Weekend 1: Sat Dec 12 – Sun Dec 13 — Festive Food, Thames Markets & Greenwich
+- **Saturday (Foodie Thames Walk + Rink):**
+  - **Morning / Lunch (10:30–11:00 AM):** Start at **Christmas at Borough Market** `🗓️ [Weekday Better for lunch / early Sat morning]` before midday crowds—hunt down a Christmas sandwich, gourmet mince pie, and mulled cider. *(Closes at 5 PM on weekdays, so only doable Mon–Fri at lunchtime.)*
+  - **Afternoon:** Walk along the river past **Winter by the River** → arrive at **Southbank Centre Winter Market** `🗓️ [Weekday Better]` by dusk for fairy lights, raclette, and mulled wine.
+  - **Evening:** **Skate at Somerset House** `🗓️ [Weekday Better for beginners]` (or just watch from the courtyard + optional dinner at **The Chalet by Jimmy Garcia**), *or* **Glide at Battersea Power Station** `🗓️ [Weekday Better]`.
+- **Sunday (Greenwich Full Day vs. West London):**
+  - *Option A ([[Greenwich]]) `☀️ [Weekend Best]`:* **Greenwich Market** + **Cutty Sark Weekend Street Food Market (Fri–Sun only)** + Greenwich Park sunset + **Queen's House Ice Rink** + cosy **Sunday Roast** at **Trafalgar Tavern** or **The Cutty Sark Pub** (+ Cineworld O2 movie!).
+  - *Option B (West London):* **Hyde Park Winter Wonderland** `🗓️ [Weekday Better]` (only do Sunday if you can't go Mon–Thu evening!) → walk/bus to **The Churchill Arms** `🗓️ [Weekday Better]` in Kensington at dusk.
 
 ### Weekend 2: Sat Dec 19 – Sun Dec 20 — Light Trails, Carols & Big Finale
-- **Saturday (Afternoon Tea + Botanical Magic):**
-  - **Day / Afternoon:** Treat yourself to **Fortnum & Mason Festive Afternoon Tea** in Piccadilly (or browse **Coal Drops Yard** / **Mayfair**), then hop on the District line out to Kew.
-  - **Evening:** **Christmas at Kew Gardens** (book a ~5:00–6:30 PM slot ASAP—sells out fast!).
-- **Sunday (Carols or Festive Theatre):**
-  - **Afternoon / Evening:** **Carols at Royal Albert Hall** (runs Dec 19–24!) *or* **A Christmas Carol at The Old Vic** / **ENB Nutcracker at London Coliseum**, paired with a dusk stop at **Trafalgar Square** for the Norwegian tree.
+- **Saturday (King's Cross / Mayfair + Botanical Magic):**
+  - **Day / Afternoon:** Browse **Coal Drops Yard (King's Cross)** or **Mayfair (Annabel’s & Mount Street)** `🗓️ [Weekday Better]` and pick up remaining festive treats.
+  - **Evening:** **Christmas at Kew Gardens** `🗓️ [Weekday Better]` *(Ideally move this to a **Mon–Wed evening** from Liverpool Street; keep Saturday only if you can't make a weekday!)*
+- **Sunday (Concerts, Theatre & Classic London):**
+  - **Afternoon / Evening:** **Carols at Royal Albert Hall** `☀️ [Weekend Best]` (19–24 Dec) *or* **A Christmas Carol at The Old Vic** `☀️ [Weekend Best]` / **ENB Nutcracker at London Coliseum** `☀️ [Weekend Best]`, paired with a dusk stop at **Trafalgar Square** (for weekend carolers around the Norwegian tree) `☀️ [Weekend Best]`.
 
 ### Christmas Week & Crucial First-Timer Tips (Mon Dec 21 – Fri Dec 25)
 - **Mon–Wed (Dec 21–23):** Great evenings for **last-minute festive cinema** (Prince Charles Cinema / Cineworld), a **Panto** or West End show, or grabbing any missed Borough/Southbank market snacks.
