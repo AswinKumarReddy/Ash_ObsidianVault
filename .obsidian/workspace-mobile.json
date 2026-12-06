@@ -66,10 +66,14 @@
             "id": "aac0967e3d51356e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Cognitive Core/2. Areas/Travel log/London Exploration/Christmas 26/West End Christmas Lights Walk 2026.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "West End Christmas Lights Walk 2026"
             }
           }
         ],
