@@ -37,7 +37,7 @@ A chronological, single-checklist game plan for your **first Christmas in London
 
 ### Flexible Weekday After-Work Picks (Mon–Thu from Liverpool Street)
 *Knock these out on weekday evenings whenever you have energy—same sights, far fewer crowds (and cheaper off-peak slots).*
-- [ ] **West End Christmas Lights Walk** `🗓️ [Weekday Better]` — *(12 mins on Central line to Bond St/Oxford Circus)* Bond St → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → Covent Garden.
+- [ ] **West End Christmas Lights Walk** `🗓️ [Weekday Better]` — *(12 mins on Central line to Bond St/Oxford Circus)* Bond St → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → Covent Garden. *(Detailed checklist: [[West End Christmas Lights Walk 2026]])*
 - [ ] **Christmas at Kew Gardens** `🗓️ [Weekday Better]` — *(~45–55 mins from Liverpool St; aim for 6:20–6:40 PM slot · £29.50 off-peak / £37.00 peak · Book ASAP)* 3km illuminated glasshouse & laser trail (1.5–2 hr walk).
 - [ ] **Hyde Park Winter Wonderland** `🗓️ [Weekday Better]` — *(~18 mins on Central line to Marble Arch · Pre-book timed entry at https://hydeparkwinterwonderland.com)* 1.5–2 hr Mon–Thu off-peak evening stroll: lights, Bavarian Village food, Giant Wheel / Magical Ice Kingdom (*Peter Pan* theme).
 - [ ] **Southbank Centre Winter Market & Winter by the River** `🗓️ [Weekday Better]` — *(Waterloo/Embankment)* Evening riverside walk with mulled wine, raclette & bratwurst without weekend queues.
@@ -47,7 +47,8 @@ A chronological, single-checklist game plan for your **first Christmas in London
 - [ ] **Early-Dec Free Choral Evensong** *(St Paul’s Cathedral or Westminster Abbey)* — Unticketed choral music earlier in December (main Dec 23–24 carol services require advance ballot/tickets).
 
 ### Kick-Off: Sun, Dec 6 (Today)
-- [ ] **West End Christmas Lights Walk** *(if doing today instead of a weekday)* — Start ~3:30 PM at Bond St/Oxford Circus → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → finish at Covent Garden (giant tree + hourly snowfall + dinner in Covent Garden or Chinatown).
+- [ ] **West End Christmas Lights Walk** `🗓️ [Weekday Better]` — Start ~3:30 PM at Bond St/Oxford Circus → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → finish at Covent Garden (giant tree + hourly snowfall + dinner in Covent Garden or Chinatown).
+  - Detailed street-by-street checklist: [[West End Christmas Lights Walk 2026]]
 
 ### Weekend 1: Sat Dec 12 – Sun Dec 13 — Thames Markets, Skating & Greenwich
 - **Saturday (Thames Food & Skating Loop):**
