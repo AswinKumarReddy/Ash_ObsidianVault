@@ -37,7 +37,7 @@ A chronological, single-checklist game plan for your **first Christmas in London
 
 ### Flexible Weekday After-Work Picks (Mon–Thu from Liverpool Street)
 *Knock these out on weekday evenings whenever you have energy—same sights, far fewer crowds (and cheaper off-peak slots).*
-- [ ] **West End Christmas Lights Walk** `🗓️ [Weekday Better]` — *(12 mins on Central line to Bond St/Oxford Circus)* Bond St → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → Covent Garden.
+- [ ] **West End Christmas Lights Walk** `🗓️ [Weekday Better]` — *(12 mins on Central line to Bond St/Oxford Circus)* Bond St → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → Covent Garden. *(Detailed checklist: [[West End Christmas Lights Walk 2026]])*
 - [ ] **Christmas at Kew Gardens** `🗓️ [Weekday Better]` — *(~45–55 mins from Liverpool St; aim for 6:20–6:40 PM slot · £29.50 off-peak / £37.00 peak · Book ASAP)* 3km illuminated glasshouse & laser trail (1.5–2 hr walk).
 - [ ] **Hyde Park Winter Wonderland** `🗓️ [Weekday Better]` — *(~18 mins on Central line to Marble Arch · Pre-book timed entry at https://hydeparkwinterwonderland.com)* 1.5–2 hr Mon–Thu off-peak evening stroll: lights, Bavarian Village food, Giant Wheel / Magical Ice Kingdom (*Peter Pan* theme).
 - [ ] **Southbank Centre Winter Market & Winter by the River** `🗓️ [Weekday Better]` — *(Waterloo/Embankment)* Evening riverside walk with mulled wine, raclette & bratwurst without weekend queues.
@@ -46,36 +46,9 @@ A chronological, single-checklist game plan for your **first Christmas in London
 - [ ] **Coal Drops Yard (King’s Cross) & Mayfair (Annabel’s / Mount St)** `🗓️ [Weekday Better]` — Quick evening wander to see creative artist trees & luxury festive facades.
 - [ ] **Early-Dec Free Choral Evensong** *(St Paul’s Cathedral or Westminster Abbey)* — Unticketed choral music earlier in December (main Dec 23–24 carol services require advance ballot/tickets).
 
-### Kick-Off: Sun, Dec 6 (Today) — Street-by-Street Lights Walk (`🗓️ [Weekday Better]`)
-*Take the Central line straight to **Bond Street** around ~3:30–4:00 PM (dusk) and walk West → East with zero backtracking (~2.5–3 hrs total including stops):*
-- [ ] **1. Oxford Street & Selfridges** *(Exit Bond Street Station)*
-  - [ ] **Selfridges Windows ("Christmas and the City")** — Walk along the Oxford St storefront to see the global festive cities (NY, Tokyo, Paris, London, etc.).
-  - [ ] **Disney+ *Home Alone* Takeover (Duke St side of Selfridges)** — Spot the swinging paint cans window, check out the NY subway carriage *Downtown Café* inside, or grab a slice from **Little Nero's Pizza van**.
-  - [ ] **Oxford Street Star Canopy** — Walk east toward New Bond St under the illuminated stars & 2026 Harry Potter touches.
-- [ ] **2. New Bond Street** *(Turn south off Oxford St, walk down to Piccadilly/Burlington Gardens)*
-  - [ ] **Crown Jewels Overhead Lights** — Look up at the ~90,000 LEDs styled as tiaras, pearls & the Imperial State Crown (final year of this display!).
-  - [ ] **Cartier** — Giant sparkling red ribbon wrapping the whole building + panther motif.
-  - [ ] **Dior** — Illuminated luxury facade and oversized festive window figures.
-  - [ ] **Ralph Lauren** — Illuminated charitable *Giving Tree* outside the boutique.
-- [ ] **3. Carnaby Street & Liberty London** *(Cut east through Hanover Sq / Oxford Circus to Great Marlborough St)*
-  - [ ] **Liberty London ("The Christmas Chronicles")** — Step inside the Tudor timber building to see the 5m **Diptyque "Enchanted Forest" pine tree** in the central atrium, then take the stairs/lift up to the **4th-floor Christmas Shop**.
-  - [ ] **Carnaby Street ("Press Play on Christmas" 2026)** — Walk beneath the neon 90s installation.
-  - [ ] **Kingly Court** *(Step through the archway off Carnaby)* — Quick look at the 3-storey fairy-lit courtyard (great place for a coffee/warm drink break).
-- [ ] **4. Regent Street** *(Step out from Carnaby onto Regent St, walk south toward Piccadilly Circus)*
-  - [ ] **Regent Street "Spirit of Christmas" Angels** — Stop mid-curve for the classic wide-angle photo of the giant glowing angels.
-  - [ ] **Hamleys** *(188–196 Regent St)* — See the animated toy windows and walk through a floor or two of the historic 7-storey toy shop.
-- [ ] **5. Piccadilly: Burlington Arcade & Fortnum & Mason** *(From Piccadilly Circus, walk 3 mins west along Piccadilly—then loop back east)*
-  - [ ] **Burlington Arcade ("Regency Rout" 2026)** — Stroll through the covered Regency passage with champagne carpet, crystal chandeliers, emerald/ruby drapes, hand-painted Christmas Grotto facade & top-hatted Beadles.
-  - [ ] **Fortnum & Mason (181 Piccadilly)** — Look at the giant Advent Calendar facade and hunt for the **hidden mischievous mice** across all 7 *"Christmas at Home"* story windows; pop into the **ground-floor Food Hall** for festive tins, mince pies, or spiced biscuits.
-- [ ] **6. Leicester Square & Chinatown (`[[Leicester Square]]`)** *(Walk 5 mins east from Piccadilly Circus)*
-  - [ ] **Scenes in the Square Bronze Statues** — Spot Harry Potter, Batman, Paddington, Charlie Chaplin & Mr. Bean in the lit-up gardens.
-  - [ ] **Christmas in Leicester Square Market** — Quick browse of the wooden cabins.
-  - [ ] **Chinatown Gate & Lanterns** — Walk down Gerrard St / Lisle St for a quick handheld bite (*Bun House* molten custard bun, *Chinatown Bakery* taiyaki, or *Chinese Tapas House* jianbing).
-- [ ] **7. Covent Garden (Grand Finale)** *(5-min walk east from Leicester Square — time arrival for :55 before the hour!)*
-  - [ ] **Hourly Snowfall on the West Piazza** — Free 2-min snow flurries **every hour on the hour until 9:00 PM** (6:00, 7:00, 8:00, 9:00 PM).
-  - [ ] **Giant 50–55ft Christmas Tree & Market Building** — Look up inside the market hall at the 40 giant golden bells, baubles, spinning mirror balls, and **The Forest of Theatre** (West End show-themed trees).
-  - [ ] **Apple Market & Street Performers** — Browse handmade crafts (until ~6 PM) and watch live buskers/carolers on the West Piazza.
-  - [ ] **Dinner / Warm Drink** — Finish with dinner nearby (e.g., *Bancone*, *Dishoom*, *Bubala*, *Seven Dials Market*, or head back 5 mins to Chinatown).
+### Kick-Off: Sun, Dec 6 (Today)
+- [ ] **West End Christmas Lights Walk** `🗓️ [Weekday Better]` — Start ~3:30 PM at Bond St/Oxford Circus → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → finish at Covent Garden (giant tree + hourly snowfall + dinner in Covent Garden or Chinatown).
+  - Detailed street-by-street checklist: [[West End Christmas Lights Walk 2026]]
 
 ### Weekend 1: Sat Dec 12 – Sun Dec 13 — Thames Markets, Skating & Greenwich
 - **Saturday (Thames Food & Skating Loop):**
