@@ -47,7 +47,7 @@ A chronological, single-checklist game plan for your **first Christmas in London
 - [ ] **Early-Dec Free Choral Evensong** *(St Paul’s Cathedral or Westminster Abbey)* — Unticketed choral music earlier in December (main Dec 23–24 carol services require advance ballot/tickets).
 
 ### Kick-Off: Sun, Dec 6 (Today)
-- [ ] **West End Christmas Lights Walk** *(if doing today instead of a weekday)* — Start ~3:30 PM at Bond St/Oxford Circus → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → finish at Covent Garden (giant tree + hourly snowfall + dinner in Covent Garden or Chinatown).
+- [ ] **West End Christmas Lights Walk** *(if doing today instead of a weekday)* — Start ~3:30 PM at Bond St/Oxford Circus → Carnaby St → Regent St → Fortnum & Mason windows → Leicester Square Market → finish at Covent Garden (giant tree + hourly snowfall + dinner in Covent Garden or Chinatown). 
 
 ### Weekend 1: Sat Dec 12 – Sun Dec 13 — Thames Markets, Skating & Greenwich
 - **Saturday (Thames Food & Skating Loop):**
