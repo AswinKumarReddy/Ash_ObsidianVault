@@ -33,10 +33,10 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
   - [x] **Selfridges Windows ("Christmas and the City")** — Walk along the Oxford St storefront to see the global festive cities (NY, Tokyo, Paris, London, etc.).
 
 - [ ] **2. New Bond Street** *(Turn south off Oxford St, walk down toward Piccadilly/Burlington Gardens)* · [📍 New Bond St Map](https://www.google.com/maps/search/?api=1&query=New+Bond+Street+London)
-  - [ ] **Crown Jewels Overhead Lights** — Look up at the ~90,000 LEDs styled as tiaras, pearls & the Imperial State Crown (final year of this display!).
-  - [ ] **Cartier** — Giant sparkling red ribbon wrapping the whole building + panther motif.
-  - [ ] **Dior** — Illuminated luxury facade and oversized festive window figures.
-  - [ ] **Ralph Lauren** — Illuminated charitable *Giving Tree* outside the boutique.
+  - [x] **Ralph Lauren** — Illuminated charitable *Giving Tree* outside the boutique.
+  - [x] **Dior** — Illuminated luxury facade and oversized festive window figures.
+  - [x] **Cartier** — Giant sparkling red ribbon wrapping the whole building + panther motif.
+  - [x] **Crown Jewels Overhead Lights** — Look up at the ~90,000 LEDs styled as tiaras, pearls & the Imperial State Crown (final year of this display!).
 
 - [ ] **3. Carnaby Street & Liberty London** *(Cut east through Hanover Sq / Oxford Circus to Great Marlborough St)* · [📍 Carnaby St Map](https://www.google.com/maps/search/?api=1&query=Carnaby+Street+London) · [📍 Liberty Map](https://www.google.com/maps/search/?api=1&query=Liberty+London+Regent+Street)
   - [ ] **Liberty London ("The Christmas Chronicles")** — Step inside the Tudor timber building to see the 5m **Diptyque "Enchanted Forest" pine tree** in the central atrium, then take the stairs/lift up to the **4th-floor Christmas Shop**.
