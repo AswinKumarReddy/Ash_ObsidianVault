@@ -40,7 +40,7 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
 
 - [ ] **3. Carnaby Street & Liberty London** *(Cut east through Hanover Sq / Oxford Circus to Great Marlborough St)* · [📍 Carnaby St Map](https://www.google.com/maps/search/?api=1&query=Carnaby+Street+London) · [📍 Liberty Map](https://www.google.com/maps/search/?api=1&query=Liberty+London+Regent+Street)
   - [ ] **Liberty London ("The Christmas Chronicles")** — Step inside the Tudor timber building to see the 5m **Diptyque "Enchanted Forest" pine tree** in the central atrium, then take the stairs/lift up to the **4th-floor Christmas Shop**.
-  - [ ] **Kingly Court** *(Step through the archway off Carnaby)* — Quick look at the 3-storey fairy-lit courtyard (great spot for a coffee/warm drink break).
+  - [x] **Kingly Court** *(Step through the archway off Carnaby)* — Quick look at the 3-storey fairy-lit courtyard (great spot for a coffee/warm drink break).
   - [x] **Carnaby Street ("Press Play on Christmas" 2026)** — Walk beneath the neon 90s installation.
 
 - [ ] **4. Regent Street** *(Step out from Carnaby onto Regent St, walk south toward Piccadilly Circus)* · [📍 Regent St Map](https://www.google.com/maps/search/?api=1&query=Regent+Street+London)
