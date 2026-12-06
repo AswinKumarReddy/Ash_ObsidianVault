@@ -17,7 +17,7 @@ tags:
 - [ ] Tokyo revengers
 - [ ] Mushoku Tensei: Jobless reincarnation
 - [ ] All devouring whale
-- [ ] dan da dan 2
+- [x] dan da dan 2
 - [ ] lord of Mysteries
 - [ ] To be Hero X
 - [x] Dr. Stone
