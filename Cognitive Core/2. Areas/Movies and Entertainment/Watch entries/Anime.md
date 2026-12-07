@@ -14,7 +14,6 @@ tags:
 - [x] My Hero Academia - Final season
 - [ ] Tokyo Revengers
 - [x] Wind Breaker
-- [ ] Tokyo revengers
 - [ ] Mushoku Tensei: Jobless reincarnation
 - [ ] All devouring whale
 - [x] dan da dan 2
