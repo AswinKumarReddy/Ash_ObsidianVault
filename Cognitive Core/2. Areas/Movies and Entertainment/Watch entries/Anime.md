@@ -19,6 +19,7 @@ tags:
 - [x] dan da dan 2
 - [ ] lord of Mysteries
 - [ ] To be Hero X
+- [ ] The legend of Hei
 - [x] Dr. Stone
 - [x] Chainsaw Man
 - [x] Vinland Saga
