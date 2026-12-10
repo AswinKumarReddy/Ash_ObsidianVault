@@ -1,4 +1,7 @@
 - [ ] Game of Throne
 - [ ] Breaking bad
 - [ ] Dark
-- [ ] 
+- [ ] Stranger things (final season)
+- [ ] Narcos
+- [ ] Better call saul
+- [ ] Peaky Blinder
