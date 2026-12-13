@@ -1,32 +1,42 @@
+---
+tags:
+  - cooking
+  - recipe
+  - rice
+  - vegetarian
+  - brinjal
+  - vangibath
+---
 
-Prerequicites:
-- Binjal - 250gm
-- Vangibat masala (packet)
+## Prerequisites
+
+- Brinjal - 250gm
+- Vangibath masala (packet)
 - Onion - 2 onions
-- Kaju 15 gm - optional
+- Kaju, 15 gm - optional
 - Toasted peanuts
-- Tamarind juice
-  - one lemon sized tamarind crushed in water for 10mins to get the soaked juice 
-- Dry or Fresh coconut
-  - dry to store for later 
-  - Fresh to eat immediately 
-- popu stuff
+- Tamarind juice:
+  - One lemon-sized tamarind crushed in water for 10 mins to get the soaked juice
+- Dry or Fresh coconut:
+  - Dry to store for later
+  - Fresh to eat immediately
+- Popu stuff:
   - Mustard
   - Jeera
-  - Uddibyallu / uraddal
-  - Senaga byallu/ chana dal
+  - Uddibyallu / urad dal
+  - Senaga byallu / chana dal
   - Red chilli
   - Curry leaves
-- cooked rice
+- Cooked rice
 
+## Preparation
 
-Preparation 
-- start with popu
-- Mustard , pulses , jeera, red chilli, curry leaves - in this order
-- Next onions in (stirr till slight color changes)
-- 1/4 spoon of ginger garlic paste (stir 2mins on mid flame)
-- Add pre cut brinja soaked in water( with slight salt if u want to cook faster)
-- Stirr for a bit and close with lid to properly cook brinjal (5mins)
-- Add msala powder and tamarind juice into the kadai (7mins till oil satrt coming out)
-  - full 100gm is toomuch add maybe 60 to 70gm
-- add roasted peanuts
+1. Start with popu:
+   - Mustard, pulses, jeera, red chilli, curry leaves - in this order
+2. Next onions in (stir till slight color changes)
+3. Add 1/4 spoon of ginger garlic paste (stir 2 mins on mid flame)
+4. Add pre-cut brinjal soaked in water (with slight salt if you want to cook faster)
+5. Stir for a bit and close with lid to properly cook brinjal (5 mins)
+6. Add masala powder and tamarind juice into the kadai (7 mins till oil starts coming out)
+   - Full 100gm is too much, add maybe 60 to 70gm
+7. Add roasted peanuts

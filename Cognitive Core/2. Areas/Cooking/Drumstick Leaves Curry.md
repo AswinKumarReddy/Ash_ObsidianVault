@@ -1,40 +1,43 @@
 ---
 tags:
   - cooking
-  - untitled
+  - recipe
+  - curry
+  - vegetarian
+  - drumstick-leaves
 ---
-### Ingredients:
 
-- Drumstick leaves (They shrink a lot so have more if need more portions)
+## Ingredients
+
+- Drumstick leaves (They shrink a lot, so have more if you need more portions)
 - Onion
-- Tadka/Talimpu basics
-	- Jeera / jilakar
-	- Mustard / aavalu
-	- Chana Dal  
-	- Urad Dal
-	- Curry Leave / Karivepaku
-	- Red Chilly
+- Tadka/Talimpu basics:
+  - Jeera / jilakar
+  - Mustard / aavalu
+  - Chana Dal
+  - Urad Dal
+  - Curry Leaves / Karivepaku
+  - Red Chilly
 - Salt
 - Chilly Powder
-- Dry Coconut power (Optional - Greatly Enhances tase)
-- Peanut Chutney powder (Optional - Greatly Enhances tase)
+- Dry Coconut powder (Optional - Greatly enhances taste)
+- Peanut Chutney powder (Optional - Greatly enhances taste)
 
-**Preprocess:**
-- Pluck the leave and remove any large twigs (small ones are fine)
-- Wash the leaves and separate them into a container to dry.
-- Thinly slice onions.
+## Preprocess
 
+- Pluck the leaves and remove any large twigs (small ones are fine)
+- Wash the leaves and separate them into a container to dry
+- Thinly slice onions
 
-### Procedure:
+## Procedure
 
-1. Take some oli (2 table spoons - adjust based on leaf qunatitiy) in kadai
-2. Start with basic tadka
-	1. Start with jeera and mustard
-	2. Add Chanadal and Urad dal, let them be properly toasted for a crispy texture (they are done once they stop bubbling)
-3. Add onions and sauté them for 2 mins (they should look reduced and slightly golden and old should start sufacing again)
-4. Add Drumstick leaves into the kadai, add some salt and mix it a bit ~2mins(to speed up cooking and also for evenly spread taste)
-5. Close the Kadai with a lid and leave it in sim for 3 -5 mins, let the heat cook the leaves
-6. Add Chilli powder and mix the whole thing a bit, adjust he salt and spice as needed.
-7. Add Coconut power and Peanut masala powder and mix it well (~1min)
+1. Take some oil (2 table spoons - adjust based on leaf quantity) in kadai
+2. Start with basic tadka:
+   1. Start with jeera and mustard
+   2. Add Chana dal and Urad dal, let them be properly toasted for a crispy texture (they are done once they stop bubbling)
+3. Add onions and sauté them for 2 mins (they should look reduced and slightly golden, and oil should start surfacing again)
+4. Add Drumstick leaves into the kadai, add some salt and mix it a bit ~2 mins (to speed up cooking and also for evenly spread taste)
+5. Close the Kadai with a lid and leave it in sim for 3 - 5 mins; let the heat cook the leaves
+6. Add Chilli powder and mix the whole thing a bit; adjust the salt and spice as needed
+7. Add Coconut powder and Peanut masala powder and mix it well (~1 min)
 8. Done!!
-
