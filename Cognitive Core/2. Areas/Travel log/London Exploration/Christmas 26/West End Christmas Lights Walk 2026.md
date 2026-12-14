@@ -51,8 +51,8 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
   - [x] **Regent Street "Spirit of Christmas" Angels** — Stop mid-curve for the classic wide-angle photo of the giant glowing angels.
 
 - [ ] **5. Piccadilly: Burlington Arcade & Fortnum & Mason** *(From Piccadilly Circus, walk 3 mins west along Piccadilly, then loop back east)* · [📍 Burlington Arcade Map](https://www.google.com/maps/search/?api=1&query=Burlington+Arcade+Piccadilly+London) · [📍 Fortnum & Mason Map](https://www.google.com/maps/search/?api=1&query=Fortnum+%26+Mason+181+Piccadilly+London)
-  - [ ] **Burlington Arcade ("Regency Rout" 2026)** — Stroll through the covered Regency passage with champagne carpet, crystal chandeliers, emerald/ruby drapes, hand-painted Christmas Grotto facade & top-hatted Beadles.
-  - [ ] **Fortnum & Mason (181 Piccadilly)** — Look at the giant Advent Calendar facade and hunt for the **hidden mischievous mice** across all 7 *"Christmas at Home"* story windows; pop into the **ground-floor Food Hall** for festive tins, mince pies, or spiced biscuits.
+  - [x] **Fortnum & Mason (181 Piccadilly)** — Look at the giant Advent Calendar facade and hunt for the **hidden mischievous mice** across all 7 *"Christmas at Home"* story windows; pop into the **ground-floor Food Hall** for festive tins, mince pies, or spiced biscuits.
+  - [x] **Burlington Arcade ("Regency Rout" 2026)** — Stroll through the covered Regency passage with champagne carpet, crystal chandeliers, emerald/ruby drapes, hand-painted Christmas Grotto facade & top-hatted Beadles.
 
 - [ ] **6. Leicester Square & Chinatown (`[[Leicester Square]]`)** *(Walk 5 mins east from Piccadilly Circus)* · [📍 Leicester Square Map](https://www.google.com/maps/search/?api=1&query=Leicester+Square+London) · [📍 Chinatown Map](https://www.google.com/maps/search/?api=1&query=Chinatown+Gerrard+Street+London)
   - [ ] **Scenes in the Square Bronze Statues** — Spot Harry Potter, Batman, Paddington, Charlie Chaplin & Mr. Bean in the lit-up gardens.
