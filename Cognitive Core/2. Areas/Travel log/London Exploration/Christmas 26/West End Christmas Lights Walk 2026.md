@@ -31,6 +31,7 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
   - [ ] **Oxford Street Star Canopy** — Walk east toward New Bond St under the illuminated stars & 2026 Harry Potter touches.
   - [x] **Disney+ *Home Alone* Takeover (Duke St side of Selfridges)** — Spot the swinging paint cans window, check out the NY subway carriage *Downtown Café* inside, or grab a slice from **Little Nero's Pizza van**.
   - [x] **Selfridges Windows ("Christmas and the City")** — Walk along the Oxford St storefront to see the global festive cities (NY, Tokyo, Paris, London, etc.).
+  [Journal link](diarium://view?entryId=639321122814017180)
 
 - [ ] **2. New Bond Street** *(Turn south off Oxford St, walk down toward Piccadilly/Burlington Gardens)* · [📍 New Bond St Map](https://www.google.com/maps/search/?api=1&query=New+Bond+Street+London)
   - [x] **Ralph Lauren** — Illuminated charitable *Giving Tree* outside the boutique.
