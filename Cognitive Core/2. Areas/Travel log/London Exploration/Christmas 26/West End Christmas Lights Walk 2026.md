@@ -47,8 +47,8 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
   [Journal link](diarium://view?entryId=639321122814017180)
   
 - [ ] **4. Regent Street** *(Step out from Carnaby onto Regent St, walk south toward Piccadilly Circus)* · [📍 Regent St Map](https://www.google.com/maps/search/?api=1&query=Regent+Street+London)
-  - [ ] **Regent Street "Spirit of Christmas" Angels** — Stop mid-curve for the classic wide-angle photo of the giant glowing angels.
-  - [ ] **Hamleys** *(188–196 Regent St)* — See the animated toy windows and walk through a floor or two of the historic 7-storey toy shop.
+  - [x] **Hamleys** *(188–196 Regent St)* — See the animated toy windows and walk through a floor or two of the historic 7-storey toy shop.
+  - [x] **Regent Street "Spirit of Christmas" Angels** — Stop mid-curve for the classic wide-angle photo of the giant glowing angels.
 
 - [ ] **5. Piccadilly: Burlington Arcade & Fortnum & Mason** *(From Piccadilly Circus, walk 3 mins west along Piccadilly, then loop back east)* · [📍 Burlington Arcade Map](https://www.google.com/maps/search/?api=1&query=Burlington+Arcade+Piccadilly+London) · [📍 Fortnum & Mason Map](https://www.google.com/maps/search/?api=1&query=Fortnum+%26+Mason+181+Piccadilly+London)
   - [ ] **Burlington Arcade ("Regency Rout" 2026)** — Stroll through the covered Regency passage with champagne carpet, crystal chandeliers, emerald/ruby drapes, hand-painted Christmas Grotto facade & top-hatted Beadles.
