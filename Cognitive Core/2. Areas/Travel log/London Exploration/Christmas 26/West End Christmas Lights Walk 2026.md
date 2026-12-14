@@ -38,12 +38,14 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
   - [x] **Dior** — Illuminated luxury facade and oversized festive window figures.
   - [x] **Cartier** — Giant sparkling red ribbon wrapping the whole building + panther motif.
   - [x] **Crown Jewels Overhead Lights** — Look up at the ~90,000 LEDs styled as tiaras, pearls & the Imperial State Crown (final year of this display!).
+  [Journal link](diarium://view?entryId=639321122814017180)
 
 - [ ] **3. Carnaby Street & Liberty London** *(Cut east through Hanover Sq / Oxford Circus to Great Marlborough St)* · [📍 Carnaby St Map](https://www.google.com/maps/search/?api=1&query=Carnaby+Street+London) · [📍 Liberty Map](https://www.google.com/maps/search/?api=1&query=Liberty+London+Regent+Street)
   - [ ] **Liberty London ("The Christmas Chronicles")** — Step inside the Tudor timber building to see the 5m **Diptyque "Enchanted Forest" pine tree** in the central atrium, then take the stairs/lift up to the **4th-floor Christmas Shop**.
   - [x] **Kingly Court** *(Step through the archway off Carnaby)* — Quick look at the 3-storey fairy-lit courtyard (great spot for a coffee/warm drink break).
   - [x] **Carnaby Street ("Press Play on Christmas" 2026)** — Walk beneath the neon 90s installation.
-
+  [Journal link](diarium://view?entryId=639321122814017180)
+  
 - [ ] **4. Regent Street** *(Step out from Carnaby onto Regent St, walk south toward Piccadilly Circus)* · [📍 Regent St Map](https://www.google.com/maps/search/?api=1&query=Regent+Street+London)
   - [ ] **Regent Street "Spirit of Christmas" Angels** — Stop mid-curve for the classic wide-angle photo of the giant glowing angels.
   - [ ] **Hamleys** *(188–196 Regent St)* — See the animated toy windows and walk through a floor or two of the historic 7-storey toy shop.
@@ -68,6 +70,6 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
 ## Visit Log
 > Log each outing in one row and paste the link to that day's journal record (where your perspective, photos, and full day details live).
 
-| Date | Did / Highlights | Journal Link | Personal Notes |
-| --- | --- | --- | --- |
-| YYYY-MM-DD | | `[[Daily Note Link]]` | |
+| Date       | Did / Highlights                                 | Journal Link                                              | Personal Notes |
+| ---------- | ------------------------------------------------ | --------------------------------------------------------- | -------------- |
+| YYYY-MM-DD | Bond st, Carnaby st, Selfride windows, Regent st | [Journal link](diarium://view?entryId=639321122814017180) |                |
