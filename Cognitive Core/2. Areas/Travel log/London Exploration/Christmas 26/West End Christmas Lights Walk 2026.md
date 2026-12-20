@@ -73,3 +73,5 @@ Part of [[Christmas in London 2026]]. Take the **Central line** straight to **Bo
 | Date       | Did / Highlights                                 | Journal Link                                              | Personal Notes |
 | ---------- | ------------------------------------------------ | --------------------------------------------------------- | -------------- |
 | YYYY-MM-DD | Bond st, Carnaby st, Selfride windows, Regent st | [Journal link](diarium://view?entryId=639321122814017180) |                |
+| 2026-12-14 | Regent st, Picadelly                             | [Journal Link](diarium://view?entryId=639328872272978230) |                |
+|            |                                                  |                                                           |                |
