@@ -74,6 +74,6 @@ Part of [[Christmas in London 2026]]. A food-first, zero-ticket **East → West*
 ## Visit Log
 > Log the outing in one row and paste the link to that day's journal record (where your perspective, photos, and full day details live).
 
-| Date       | Did / Highlights | Journal Link | Personal Notes |
-| ---------- | ---------------- | ------------ | -------------- |
-| 2026-12-20 |                  | []()         |                |
+| Date       | Did / Highlights | Journal Link                                              | Personal Notes |
+| ---------- | ---------------- | --------------------------------------------------------- | -------------- |
+| 2026-12-20 |                  | [Journal link](diarium://view?entryId=639333822354445290) |                |
