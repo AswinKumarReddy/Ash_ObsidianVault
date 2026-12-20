@@ -5,6 +5,7 @@
 - [ ] Spiderman across the spider verse
 - [ ] The Odyssey
 - [ ] God father
+- [x] Everything everywhere all at once
 - [x] Lokah
 - [x] The Prestige
 - [x] Hail Mary
