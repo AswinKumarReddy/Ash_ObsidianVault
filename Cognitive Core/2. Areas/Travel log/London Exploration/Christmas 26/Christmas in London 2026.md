@@ -51,8 +51,8 @@ A chronological, single-checklist game plan for your **first Christmas in London
   - Detailed street-by-street checklist: [[West End Christmas Lights Walk 2026]]
 
 ### Weekend 1: Sat Dec 12 – Sun Dec 13 — Thames Markets, Skating & Greenwich
-- **Saturday (Thames Food & Skating Loop):**
-  - [ ] **Christmas at Borough Market** *(go early at 10:30–11:00 AM if you didn't do a weekday lunch)* — Hunt down festive sandwiches, mince pies & mulled cider.
+- **Saturday (Thames Food & Skating Loop):** *(Detailed checklist: [[Thames Markets & Trafalgar Carols Walk 2026]])*
+  - [ ] **Christmas at Borough Market** *(go early at 10:30–11:00 AM or Sun before 4 PM)* — Hunt down festive sandwiches, mince pies & mulled cider.
   - [ ] **River Walk: Winter by the River → Southbank Centre Winter Market** *(skip or repeat lightly if already done on a weekday)*.
   - [ ] **Somerset House Courtyard + Ice Rink** *(https://www.somersethouse.org.uk)* — **Skate** (book a calmer weekday slot if learning!) *or* soak in the 40ft tree atmosphere + optional splurge dinner at **The Chalet by Jimmy Garcia** (tableside Alpine raclette) — *or* **Glide at Battersea Power Station**.
 - **Sunday (Greenwich Full Day):**
@@ -61,7 +61,8 @@ A chronological, single-checklist game plan for your **first Christmas in London
 ### Weekend 2: Sat Dec 19 – Sun Dec 20 — Last Lights, Theatre & Carols
 - **Saturday:**
   - [ ] **Catch-Up Day** — Cover any unchecked items from the Weekday After-Work list (e.g., **Christmas at Kew** if you couldn't make Mon–Wed, **Coal Drops Yard / Mayfair**, or **Winter Wonderland**).
-- **Sunday (Big Cultural Finale `☀️ [Weekend Best]`):**
+- **Sunday, Dec 20 (Today's Plan + Cultural Finale `☀️ [Weekend Best]`):**
+  - [ ] **Thames Markets & Trafalgar Carols Walk** *(Today's active plan — Borough Market → Winter by the River → Southbank → Somerset House → Trafalgar Square Carols)* — Detailed checklist: [[Thames Markets & Trafalgar Carols Walk 2026]]
   - [ ] **Carols at Royal Albert Hall** *(19–24 Dec · ~2.5 hrs · £25–£85+)* — Grand orchestral & choir sing-along concert (great solo!).
   - [ ] ***A Christmas Carol* at The Old Vic** *(12 Nov 2026 – 9 Jan 2027 · ~2 hrs · £40–£115+)* — Dickens' famous stage play starring Giles Terera (totally different from Royal Albert Hall—do either or both!).
   - [ ] **Trafalgar Square at Dusk** `☀️ [Weekend Best]` — See the Norwegian Christmas tree, Trafalgar Square Market stalls, and weekend carolers.
