@@ -43,7 +43,7 @@ Part of [[Christmas in London 2026]]. A food-first, zero-ticket **East → West*
   - [ ] <span style="color:#e53935"><b>The Black Pig (Gourmet Christmas Sandwich)</b></span> — Slow-roasted pork, stuffing, cranberry, sage crumble & warm gravy dipping pot (or check *Sandwich Sandwich* nearby).
   - [ ] <span style="color:#e53935"><b>Warm Mince Pie or Festive Pastry</b></span> — Grab a warm mince pie (look for *Bread Ahead* for giant stuffed doughnuts or bakery stalls around the hall).
   - [ ] **Mulled Cider or Hot Spiced Apple Juice** — Warm up with a spiced drink while browsing the cheese & truffle stalls.
-  - [ ] **Optional Grazing** — *Kappacasein* melted raclette / toasted cheese sandwich or oysters/roast meats if still hungry.
+  - [x] **Optional Grazing** — *Kappacasein* melted raclette / toasted cheese sandwich or oysters/roast meats if still hungry.
 
 - [ ] **2. Winter by the River & Thames Path Walk (2:45 PM – 3:30 PM)** *(Walk West along the river from London Bridge toward Southbank)* · [📍 London Bridge City Map](https://www.google.com/maps/search/?api=1&query=London+Bridge+City+Pier+Hay%27s+Galleria+London) · [📍 Millennium Bridge Map](https://www.google.com/maps/search/?api=1&query=Millennium+Bridge+London)
   - [ ] **Hay’s Galleria & Winter by the River** — Quick stroll past riverside chalets with **Tower Bridge** views behind you.
