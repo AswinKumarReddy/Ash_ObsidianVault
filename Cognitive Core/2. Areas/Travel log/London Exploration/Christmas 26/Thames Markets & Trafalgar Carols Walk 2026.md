@@ -76,4 +76,4 @@ Part of [[Christmas in London 2026]]. A food-first, zero-ticket **East → West*
 
 | Date       | Did / Highlights | Journal Link | Personal Notes |
 | ---------- | ---------------- | ------------ | -------------- |
-| 2026-12-20 |                  |              |                |
+| 2026-12-20 |                  | []()         |                |
