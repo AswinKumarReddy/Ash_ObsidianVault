@@ -194,7 +194,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 399.5
+    "width": 399.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -211,10 +212,11 @@
   },
   "active": "401ad2f8111c179d",
   "lastOpenFiles": [
-    "2. Areas/Travel log/London Exploration/Christmas 26/Christmas in London 2026.md",
-    "2. Areas/Travel log/London Exploration/Christmas 26/Thames Markets & Trafalgar Carols Walk 2026.md",
-    "2. Areas/Travel log/London Exploration/Christmas 26/West End Christmas Lights Walk 2026.md",
+    "2. Areas/Movies and Entertainment/Watch entries/Anime.md",
     "2. Areas/Movies and Entertainment/Watch entries/Movies.md",
+    "2. Areas/Travel log/London Exploration/Christmas 26/Thames Markets & Trafalgar Carols Walk 2026.md",
+    "2. Areas/Travel log/London Exploration/Christmas 26/Christmas in London 2026.md",
+    "2. Areas/Travel log/London Exploration/Christmas 26/West End Christmas Lights Walk 2026.md",
     "3. Resources/Stories/Kendrick VS Drake.md",
     "2. Areas/Cooking/Mom’s Chicken pallapalli.md",
     "3. Resources/Stories",
@@ -222,7 +224,6 @@
     "2. Areas/Cooking/Vangibath - brinjal rice.md",
     "2. Areas/Cooking/Drumstick Leaves Curry.md",
     "2. Areas/Cooking/Gongura Chicken.md",
-    "2. Areas/Movies and Entertainment/Watch entries/Anime.md",
     "2. Areas/Movies and Entertainment/Watch entries/Series.md",
     "2. Areas/Travel log/London Exploration/Christmas in London 2026.md",
     "2. Areas/Travel log/London Exploration/Christmas 26",
