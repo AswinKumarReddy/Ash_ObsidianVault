@@ -22,7 +22,7 @@ tags:
 
 ### 1. Chicken Pre-prep
 
-1. Start with one spoon of oil and cooker
+1. Start with one (sambar) spoon of oil and pressure cooker
 2. Add half spoon of ginger garlic paste
 3. Add half spoon turmeric to the oil
 4. Add chicken
