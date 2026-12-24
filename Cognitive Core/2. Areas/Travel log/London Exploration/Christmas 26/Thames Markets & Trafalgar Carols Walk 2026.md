@@ -61,9 +61,9 @@ Part of [[Christmas in London 2026]]. A food-first, zero-ticket **East → West*
   - [ ] **Warm Drink / Watch the Rink (or Skate)** — Watch from the courtyard terrace with a hot drink, or check **The Chalet by Jimmy Garcia** (West Wing) if you fancy an indoor Alpine fondue/raclette break.
 
 - [ ] <span style="color:#e53935"><b>5. Trafalgar Square Dusk, Market & Carols (5:30 PM – 6:30 PM)</b></span> *(10-min walk west along Strand)* · [📍 Trafalgar Square Map](https://www.google.com/maps/search/?api=1&query=Trafalgar+Square+London)
-  - [ ] <span style="color:#e53935"><b>Norwegian Christmas Tree</b></span> — Gifted to London by Norway every year since 1947.
   - [ ] <span style="color:#e53935"><b>Live Outdoor Charity Carols</b></span> — Listen (or sing along!) to the choir singing around the base of the tree (hourly sessions 3:00–9:00 PM daily through Dec 24).
-  - [ ] **Trafalgar Square Christmas Market** — Browse the festive stalls and grab roasted chestnuts if you spot a cart.
+  - [x] **Trafalgar Square Christmas Market** — Browse the festive stalls and grab roasted chestnuts if you spot a cart.
+  - [x] <span style="color:#e53935"><b>Norwegian Christmas Tree</b></span> — Gifted to London by Norway every year since 1947.
 
 - [ ] **6. Optional Dinner or Movie Finish (`[[Leicester Square]]`)** *(3-min walk north from Trafalgar Square)* · [📍 Leicester Square Map](https://www.google.com/maps/search/?api=1&query=Leicester+Square+London) · [📍 Chinatown Map](https://www.google.com/maps/search/?api=1&query=Chinatown+Gerrard+Street+London)
   - [ ] **Quick Dinner / Warm Noodles** — Pick a spot from `[[Leicester Square]]` (*Lanzhou Lamian* hand-pulled beef noodles, *Dishoom* Covent Garden, *Bancone* fresh pasta, *Bubala*, or Chinatown snacks).
