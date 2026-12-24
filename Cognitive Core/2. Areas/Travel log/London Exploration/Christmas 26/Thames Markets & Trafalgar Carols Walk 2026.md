@@ -40,8 +40,8 @@ Part of [[Christmas in London 2026]]. A food-first, zero-ticket **East → West*
 
 - [ ] <span style="color:#e53935"><b>1. Christmas at Borough Market (1:00 PM – 2:45 PM)</b></span> *(London Bridge Station · Open 10 AM–4 PM today)* · [📍 Borough Market Map](https://www.google.com/maps/search/?api=1&query=Borough+Market+London)
   - [ ] <span style="color:#e53935"><b>Walk through the decorated Market Hall & Three Crown Square</b></span> — Look for the giant Christmas tree, garlands, and overhead decorations under the Victorian railway arches.
-  - [ ] <span style="color:#e53935"><b>The Black Pig (Gourmet Christmas Sandwich)</b></span> — Slow-roasted pork, stuffing, cranberry, sage crumble & warm gravy dipping pot (or check *Sandwich Sandwich* nearby).
   - [ ] **Mulled Cider or Hot Spiced Apple Juice** — Warm up with a spiced drink while browsing the cheese & truffle stalls.
+  - [x] <span style="color:#e53935"><b>The Black Pig (Gourmet Christmas Sandwich)</b></span> — Slow-roasted pork, stuffing, cranberry, sage crumble & warm gravy dipping pot (or check *Sandwich Sandwich* nearby).
   - [x] <span style="color:#e53935"><b>Warm Mince Pie or Festive Pastry</b></span> — Grab a warm mince pie (look for *Bread Ahead* for giant stuffed doughnuts or bakery stalls around the hall).
   - [x] **Optional Grazing** — *Kappacasein* melted raclette / toasted cheese sandwich or oysters/roast meats if still hungry.
 
