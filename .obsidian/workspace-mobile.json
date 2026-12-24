@@ -70,7 +70,10 @@
               "state": {
                 "file": "Cognitive Core/2. Areas/Cooking/Mom’s Chicken pallapalli.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Mom’s Chicken pallapalli"
