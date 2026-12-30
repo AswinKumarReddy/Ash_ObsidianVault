@@ -15,7 +15,10 @@
               "state": {
                 "file": "2. Areas/Travel log/London Exploration/Christmas 26/Thames Markets & Trafalgar Carols Walk 2026.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Thames Markets & Trafalgar Carols Walk 2026"
